@@ -523,7 +523,7 @@ async function loadData(){
     } catch(e) { console.warn('History error:', e); }
     
     // Берём только текущий турнир (27 или последний)
-    const currentTournament = 34;
+    const currentTournament = 35;
     TEAMS = teams.filter(t => t.tournament_id === currentTournament);
     
     // Прибиваем историю игроков
