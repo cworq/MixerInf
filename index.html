@@ -20,5 +20,7 @@ a:focus-visible{outline:4px solid #fff}
 <p>Новый адрес откроется сам через несколько секунд.</p>
 <a href="https://mixer.jauap.fun/">mixer.jauap.fun</a>
 </main>
+<script>// Открываем ту же страницу, на которую вела старая ссылка.
+if (location.hash.length > 1) { var u = 'https://mixer.jauap.fun/' + location.hash; document.querySelector('a').href = u; setTimeout(function () { location.replace(u) }, 2500) }</script>
 </body>
 </html>
